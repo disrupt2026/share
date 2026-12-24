@@ -10,7 +10,7 @@ title: Shared docs
 ```base
 filters:
   and:
-    - file.inFolder("p")
+    - file.inFolder("shared")
     - file.ext == "md"
 views:
   - type: list
