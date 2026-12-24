@@ -62,22 +62,22 @@ Pulmonary function testing in 73 children following SARS-CoV-2 seroconversion sh
 
 ## References
 
-| Authors | Year | Title | Journal | Zotero key |
+| Authors | Year | Title | Journal | DOI |
 | --- | --- | --- | --- | --- |
-| Buonsenso et al. | 2022 | Clinical Characteristics, Activity Levels and Mental Health Problems in Children with Long Coronavirus Disease | *Pediatric Infectious Disease Journal* | YMD3QGPE |
-| Gonzalez-Aumatell et al. | 2022 | Social, Academic and Health Status Impact of Long COVID on Children and Young People | *Children* | MVSM7V9T |
-| Siberry & Rowe | 2022 | Pediatric Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome | *Current Pediatrics Reports* | LA27J58Z |
-| Faux-Nightingale et al. | 2024 | Experiences and care needs of children with long COVID: a qualitative study | *BJGP Open* | G5H3V43R |
-| Wechsler et al. | 2024 | Somatic, emotional, and gastrointestinal symptom severity are increased among children and adolescents with COVID-19 | *Journal of Pediatric Gastroenterology* | 32B7QHHM |
-| Botdorf et al. (RECOVER) | 2024 | EHR-based Case Identification of Pediatric Long COVID | *medRxiv* (preprint) | 2RPLVJNY |
-| Li et al. (RECOVER) | 2024 | Post-acute and Chronic Kidney Function Outcomes of COVID-19 in Children | *medRxiv* (preprint) | J57ZD9PY |
-| Jing et al. (RECOVER) | 2024 | Federated learning framework for detection of MIS-C subphenotypes | *medRxiv* (preprint) | AJJZI6IF |
-| Ford et al. (CDC) | 2025 | Functional Limitations and Illness-Related Absenteeism among School-Aged Children with Long COVID | *Emerging Infectious Diseases* | XDFGU6NU |
-| Rollins et al. | 2025 | Neurologic and Psychological Outcomes 2 Years After MIS-C | *JAMA* | T5NRKP8K |
-| Kamel et al. | 2025 | Exploring long COVID in pediatric patients: clinical insights from a long COVID clinic | *Frontiers in Pediatrics* | IEC5K5YN |
-| Villatoro et al. | 2025 | Enhancing Pediatric Long COVID Care Through Telementoring: ECHO Program | *Journal of Developmental & Behavioral Pediatrics* | LP8ML4HW |
-| Zhang, Thacker et al. (RECOVER) | 2025 | Cardiovascular post-acute sequelae of SARS-CoV-2 in children and adolescents | *Nature Communications* | GKT27GJ4 |
-| Rhee et al. (RECOVER) | 2026 | Social Determinants of Health and Pediatric Long COVID in the United States | *JAMA Pediatrics* | V5RJAFS7 |
-| Miller et al. | 2026 | Interdisciplinary Pediatric Long-COVID Care: Interventions and Health-Related Quality of Life | *Open Forum Infectious Diseases* | 48PWDTWB |
-| Weaver et al. | 2026 | Characterizing Pediatric ME/CFS: Symptom Burden and Functional Impairment (MCAM) | *Journal of Chronic Fatigue Syndrome* | IYAXLE35 |
-| Joseph et al. | 2023 | Exercise Pathophysiology in ME/CFS and Postacute Sequelae of SARS-CoV-2: More in Common Than Not? | *CHEST* | I2V98X9S |
+| Buonsenso et al. | 2022 | Clinical Characteristics, Activity Levels and Mental Health Problems in Children with Long Coronavirus Disease | *Future Microbiology* | [10.2217/fmb-2021-0285](https://doi.org/10.2217/fmb-2021-0285) |
+| Gonzalez-Aumatell et al. | 2022 | Social, Academic and Health Status Impact of Long COVID on Children and Young People | *Children* | [10.3390/children9111677](https://doi.org/10.3390/children9111677) |
+| Siberry & Rowe | 2022 | Pediatric Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome | *Pediatric Infectious Disease Journal* | [10.1097/INF.0000000000003477](https://doi.org/10.1097/INF.0000000000003477) |
+| Faux-Nightingale et al. | 2024 | Experiences and care needs of children with long COVID: a qualitative study | *BJGP Open* | [10.3399/BJGPO.2023.0143](https://doi.org/10.3399/BJGPO.2023.0143) |
+| Wechsler et al. | 2024 | Somatic, emotional, and gastrointestinal symptom severity are increased among children and adolescents with COVID-19 | *Neurogastroenterology & Motility* | [10.1111/nmo.14909](https://doi.org/10.1111/nmo.14909) |
+| Botdorf et al. (RECOVER) | 2024 | EHR-based Case Identification of Pediatric Long COVID | *medRxiv* (preprint) | [10.1101/2024.05.23.24307492](https://doi.org/10.1101/2024.05.23.24307492) |
+| Li et al. (RECOVER) | 2024 | Post-acute and Chronic Kidney Function Outcomes of COVID-19 in Children | *medRxiv* (preprint) | [10.1101/2024.06.25.24309488](https://doi.org/10.1101/2024.06.25.24309488) |
+| Jing et al. (RECOVER) | 2024 | Federated learning framework for detection of MIS-C subphenotypes | *medRxiv* (preprint) | [10.1101/2024.01.26.24301827](https://doi.org/10.1101/2024.01.26.24301827) |
+| Ford et al. (CDC) | 2025 | Functional Limitations and Illness-Related Absenteeism among School-Aged Children with Long COVID | *Emerging Infectious Diseases* | [10.3201/eid3114.251035](https://doi.org/10.3201/eid3114.251035) |
+| Rollins et al. | 2025 | Neurologic and Psychological Outcomes 2 Years After MIS-C | *JAMA Network Open* | [10.1001/jamanetworkopen.2025.12487](https://doi.org/10.1001/jamanetworkopen.2025.12487) |
+| Kamel et al. | 2025 | Exploring long COVID in pediatric patients: clinical insights from a long COVID clinic | *Frontiers in Pediatrics* | [10.3389/fped.2025.1640747](https://doi.org/10.3389/fped.2025.1640747) |
+| Villatoro et al. | 2025 | Enhancing Pediatric Long COVID Care Through Telementoring: ECHO Program | *Clinical Pediatrics* | [10.1177/00099228251323396](https://doi.org/10.1177/00099228251323396) |
+| Zhang, Thacker et al. (RECOVER) | 2025 | Cardiovascular post-acute sequelae of SARS-CoV-2 in children and adolescents | *Nature Communications* | [10.1038/s41467-025-56284-0](https://doi.org/10.1038/s41467-025-56284-0) |
+| Rhee et al. (RECOVER) | 2026 | Social Determinants of Health and Pediatric Long COVID in the United States | *JAMA Pediatrics* | [10.1001/jamapediatrics.2025.5485](https://doi.org/10.1001/jamapediatrics.2025.5485) |
+| Miller et al. | 2026 | Interdisciplinary Pediatric Long-COVID Care: Interventions and Health-Related Quality of Life | *Open Forum Infectious Diseases* | [10.1093/ofid/ofag155](https://doi.org/10.1093/ofid/ofag155) |
+| Weaver et al. | 2026 | Characterizing Pediatric ME/CFS: Symptom Burden and Functional Impairment (MCAM) | *The Journal of Pediatrics* | [10.1016/j.jpeds.2026.115361](https://doi.org/10.1016/j.jpeds.2026.115361) |
+| Joseph et al. | 2023 | Exercise Pathophysiology in ME/CFS and Postacute Sequelae of SARS-CoV-2: More in Common Than Not? | *CHEST* | [10.1016/j.chest.2023.03.049](https://doi.org/10.1016/j.chest.2023.03.049) |
