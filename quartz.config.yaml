@@ -121,6 +121,8 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: For the MOB
     layout:
       position: left
       priority: 50
