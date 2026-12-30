@@ -20,3 +20,32 @@
     color: var(--dark);
   }
 }
+
+// Index page: links added by hand after an auto list look like part of that list
+.bases-inline:has(+ ul) {
+  margin-bottom: 0;
+  padding-bottom: 0;
+
+  .bases-list-wrapper,
+  .bases-list-group,
+  .bases-list-group-list {
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+.bases-inline + ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  > li {
+    margin: 0;
+    padding: 0;
+    line-height: 1.65rem;
+  }
+
+  > li::before {
+    content: "- ";
+  }
+}
